@@ -1,0 +1,33 @@
+
+# Maven build output
+target/
+
+# Compiled Java files
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary and log files
+*.log
+*.tmp
+
+# Local execution screenshots
+screenshots/
+
+# Interview evidence (keep locally)
+Interview_Assessment_Evidence/
+
+# Temporary debugging and execution output
+api-response.json
+compile-output.txt
+inspection-output.txt
+screenshot-error.txt
+screenshot-test-output.txt
+test-output.txt
