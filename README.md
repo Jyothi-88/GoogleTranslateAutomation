@@ -140,7 +140,7 @@ Screenshots are captured during the main language-detection test to provide exec
 ### Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Jyothi-88/GoogleTranslateAutomation.git
 ```
 
 ### Navigate to the Project
