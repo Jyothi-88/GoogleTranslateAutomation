@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This project automates the validation of Google Translate's source-language detection functionality using dynamic test data retrieved from a REST API.
+This project demonstrates a Java-based test automation framework that validates Google Translate's automatic source-language detection functionality using dynamic test data retrieved from a REST API.
 
-The framework fetches multilingual test data from a JSONBin API, parses the JSON response, enters each text into Google Translate, and validates whether the detected source language matches the expected language.
+The framework integrates API testing and UI automation to retrieve multilingual test data, parse JSON responses, interact with Google Translate, and validate detected languages against expected results.
 
-The implementation demonstrates API integration, UI automation, dynamic test data handling, validation, reusable utilities, and automated test execution.
+The implementation showcases API integration, UI automation, dynamic test data handling, reusable framework components, validation, and automated test execution.
 
-## Assessment Objective
+## Project Objectives
 
 - Retrieve multilingual test data dynamically from a REST API.
 - Parse JSON response data using Jackson.
@@ -32,7 +32,7 @@ The implementation demonstrates API integration, UI automation, dynamic test dat
 
 ## Test Data Source
 
-The framework retrieves test data dynamically from the panel-provided JSONBin API.
+The framework retrieves test data dynamically from a JSONBin REST API.
 
 **API Endpoint:**
 
@@ -50,7 +50,7 @@ The framework validates the following language combinations:
 | como estas | Spanish | Spanish Detected |
 | नमस्कार | Hindi | Hindi Detected |
 
-The test data is fetched dynamically from the API rather than being hardcoded into the main language-detection test.
+The test data is retrieved dynamically from the API rather than being hardcoded into the main language-detection test.
 
 ## Framework Architecture
 
@@ -88,7 +88,7 @@ GoogleTranslateAutomation/
 
 ## Key Implementation Details
 
-### 1. API Integration
+### 1. REST API Integration
 
 - Uses Java HttpClient to send an HTTP GET request.
 - Validates the API response status.
@@ -161,7 +161,7 @@ mvn -Dtest=GoogleTranslateLanguageDetectionTest test
 mvn -Dtest=JsonBinApiTest test
 ```
 
-### Execute the Negative Test
+### Execute the Negative Validation Test
 
 ```bash
 mvn -Dtest=LanguageComparisonNegativeTest test
@@ -181,18 +181,18 @@ mvn test
 
 ## Execution Results
 
-The main dynamic API-based language detection test was executed successfully.
+The complete Maven test suite was executed successfully.
 
 - Main API-based language detection test: Passed.
 - English, Spanish and Hindi validations: Passed.
 - API test: Passed.
 - Negative validation test: Passed.
 - Screenshot utility test: Passed.
-- Complete Maven test suite: BUILD SUCCESS.
+- Complete Maven test suite: **BUILD SUCCESS**.
 
-Screenshots and TestNG execution reports were generated during validation.
+Screenshots and TestNG execution reports are generated during validation.
 
-## Evidence
+## Execution Evidence
 
 The project generates screenshots for the three language validations:
 
@@ -200,11 +200,9 @@ The project generates screenshots for the three language validations:
 - `LanguageDetection_Spanish.png`
 - `LanguageDetection_Hindi.png`
 
-TestNG reports are generated under:
+TestNG execution reports are generated under:
 
 `target/surefire-reports/`
-
-The execution recording and interview assessment evidence are maintained separately from the source code.
 
 ## Skills Demonstrated
 
